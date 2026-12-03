@@ -37,7 +37,7 @@
     "@types/react-dom": "19.2.3",
     "@types/three": "^0.185.1",
     "eslint": "10.16.0",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "tsx": "4.23.12",
     "typescript": "^6.0.2"
   },
